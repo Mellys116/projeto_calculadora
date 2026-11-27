@@ -31,4 +31,4 @@ Documentação técnica HTML gerada automaticamente na pasta `/docs` a partir da
 ![Documentação JavaDoc](prints/javadoc.png)
 
 ## Link do Repositório
-* **Repositório GitHub:** [https://github.com/SEU-USUARIO/projeto_calculadora](https://github.com/SEU-USUARIO/projeto_calculadora)
+* **Repositório GitHub:** [https://github.com/SEU-USUARIO-REAL/projeto_calculadora](https://github.com/SEU-USUARIO-REAL/projeto_calculadora)
